@@ -14,6 +14,11 @@
 
 </div>
 
+> This repository is a fork of [filipowm/go-unifi](https://github.com/filipowm/go-unifi), kept for
+> [nicoske/terraform-provider-unifi](https://github.com/nicoske/terraform-provider-unifi). Our changes are on the
+> [`release/v1.9`](https://github.com/nicoske/go-unifi/tree/release/v1.9) branch; `main` follows upstream. The module
+> path is still `github.com/filipowm/go-unifi`: depend on this fork with a `replace` directive.
+
 A Go client for the UniFi Network Controller API. Most resource types are **code-generated** from the
 controller's own API definitions and updated daily, with a hand-written client layer wrapping them in a
 usable, strongly-typed SDK. It powers the [Terraform provider for UniFi](https://github.com/filipowm/terraform-provider-unifi),
